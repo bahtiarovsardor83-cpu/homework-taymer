@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    background: #2a2a40;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:first-of-type {
+    background: green;
+    color: white;
+}
+
+button:last-of-type {
+    background: red;
+    color: white;
+}
+
+.notification {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    background: #22c55e;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    z-index: 9999;
+}
